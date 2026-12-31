@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en-NG">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Matchpoint Books | Bookkeeping and Tax Support</title>
+  <link rel="icon" href="logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Montserrat:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+  <header>
+    <img src="logo.svg" alt="">
+    <span class="brand">MATCHPOINT BOOKS</span>
+    <button id="menuToggle" aria-label="Menu" aria-expanded="false" aria-controls="siteNav"><span></span><span></span><span></span></button>
+    <nav id="siteNav">
+      <a href="#services">Services</a><a href="#how">How to get started</a><a href="#pricing">Pricing</a>
+      <a href="#team">Team</a><a href="#get-started">Sign up</a><a href="#faqs">FAQs</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hook">
+        <h1>Making money, but your business isn't growing?</h1>
+        <p>Know where your money goes.</p>
+      </div>
+      <p class="offer">Get your records in order.<br>Your first two weeks are free.</p>
+    </section>
+
+    <section class="card profit">
+      <div>
+        <h2>Sales are coming in.<br>So where's the profit?</h2>
+        <p>Without proper books, you can't tell what you're earning, spending or losing.</p>
+      </div>
+      <img src="images/profit.jpg" alt="">
+    </section>
+
+    <section>
+      <h2>Guesswork is expensive!</h2>
+      <div class="card mint guess">
+        <img src="images/guesswork.jpg" alt="">
+        <div>
+          <p>Unpaid invoices get forgotten.</p>
+          <p>Expenses go unnoticed.</p>
+          <p>When the tax authority asks for records, you're caught unprepared.</p>
+          <p>Even loans get harder without proof of profit.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <h2>Here’s how Matchpoint Books<br>can help</h2>
+      <article class="card service ">
+        <div><h3>Bookkeeping</h3><p>We will keep a neat record of every naira that comes in and every naira that goes out.</p></div>
+        <img src="images/bookkeeping.jpg" alt="">
+      </article>
+      <article class="card service mint flip">
+        <div><h3>Accounts Reconciliation</h3><p>We will match your books with your bank and POS records every month, so mistakes, forgotten spending and surprise bank fees don't slip through.</p></div>
+        <img src="images/reconciliation.jpg" alt="">
+      </article>
+      <article class="card service ">
+        <div><h3>Tax Support</h3><p>We will prepare and file your returns, and keep track of your tax deadlines.</p></div>
+        <img src="images/tax.jpg" alt="">
+      </article>
+    </section>
+
+    <section id="how">
+      <h2>How do you get started?</h2>
+      <ol class="card mint steps">
+        <li><a href="#get-started">Sign up</a></li>
+        <li>Send your receipts and invoices, each Friday.</li>
+        <li>Get organised records by Monday Morning.</li>
+      </ol>
+      <div class="card privacy">
+        <p>Your records stay confidential. We only share them with your permission or where the law requires it.</p>
+        <a href="privacy.html">Read our Privacy Policy</a>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <h2>Get all these for a simple price!</h2>
+      <div class="card mint pricing">
+        <div class="plan">
+          <h3>Bookkeeping</h3>
+          <div class="rates"><span>₦50,000/mo</span><span>₦500,000/Year<br>(<strong>2 months free</strong>)</span></div>
+          <p>We organize your receipts into books and ledgers</p>
+        </div>
+        <div class="plan">
+          <h3>Accounts Reconciliation</h3>
+          <div class="rates"><span>₦50,000/mo</span><span>₦500,000/Year<br>(<strong>2 months free</strong>)</span></div>
+          <p>We check your records against your bank and flag differences</p>
+        </div>
+        <div class="plan">
+          <h3>Tax Filing Support</h3>
+          <div class="rates"><span>₦70,000/mo</span><span>₦700,000/Year<br>(<strong>2 months free</strong>)</span></div>
+          <p>We prepare, file returns and keep track of your tax records.</p>
+        </div>
+        <p class="terms">Your first two weeks are free. Then pay 50% to continue the plan and the balance at the end of the month.</p>
+      </div>
+    </section>
+
+    <section id="team">
+      <h2>Here are your team-leads</h2>
+      <article class="lead">
+        <img src="images/lead-accounts.jpg" alt="Aloba Philip">
+        <div><h3>Aloba Philip<br>Accounts Team Lead</h3><p>Seasoned accountant, skilled in CBN and IFRS compliance, with over 5 years experience at FirstBank and Axa Mansard</p></div>
+      </article>
+      <article class="lead">
+        <img src="images/lead-tax.jpg" alt="John Doe">
+        <div><h3>John Doe<br>Tax Support Team Lead</h3><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore</p></div>
+      </article>
+    </section>
+
+    <section id="get-started">
+      <h2>Get Started Now</h2>
+      <form id="leadForm" class="card mint">
+        <label for="name">Tell us your Name</label>
+        <input id="name" name="name" autocomplete="name" placeholder="Amaka Musa" required>
+        <label for="whatsapp">Give us your Whatsapp Number</label>
+        <input id="whatsapp" name="whatsapp" type="tel" autocomplete="tel" placeholder="0809 123 4567" required>
+        <label for="service">Which service will you like us to help with?</label>
+        <select id="service" name="service">
+          <option>Tax Filing</option><option>Bookkeeping</option><option>Accounts Reconciliation</option>
+        </select>
+        <p class="trial">Free for two weeks. To continue, pay 50% then and the balance at month end</p>
+        <div class="center"><button class="btn" type="submit">Send My Request</button></div>
+        <p id="formMessage" role="status"></p>
+      </form>
+    </section>
+
+    <section id="faqs">
+      <h2>FAQs</h2>
+      <div class="card mint faqs">
+      <details><summary>What do you do?</summary><p>We handle bookkeeping, account reconciliation and tax support for small and medium-sized businesses.</p></details>
+      <details><summary>What does the free two weeks include?</summary><p>Two free weeks of our service, so you can see how we work before you pay.</p></details>
+      <details><summary>What does it cost afterwards?</summary><p>Bookkeeping and Accounts Reconciliation are ₦50,000 a month or ₦500,000 a year each. Tax Filing Support is ₦70,000 a month or ₦700,000 a year.</p></details>
+      <details><summary>What do I need to send?</summary><p>Your receipts and invoices each Friday, plus bank statements and POS records for reconciliation.</p></details>
+      <details><summary>My records are months behind. Can you help?</summary><p>Yes. We first bring your books up to date, then maintain them going forward.</p></details>
+      <details><summary>Is my information safe?</summary><p>Your records stay confidential. We only share them with your permission or where the law requires it.</p></details>
+      <details><summary>Do you file taxes?</summary><p>Yes. We prepare and file your returns and keep track of your deadlines.</p></details>
+      <details><summary>Do I have to keep business records?</summary><p>Yes. Failing to keep proper books, or to provide them when asked, can attract a ₦50,000 penalty for companies and ₦10,000 for others.<small>Based on the Nigeria Tax Administration Act 2025. Penalties depend on your circumstances.</small></p></details>
+      <details><summary>What if I file my taxes late?</summary><p>It can attract ₦100,000 in the first month and ₦50,000 for each month the failure continues.<small>Based on the Nigeria Tax Administration Act 2025. Penalties depend on your circumstances.</small></p></details>
+      <details><summary>What if I don't use the required invoicing system?</summary><p>Where it applies to your business, this can attract ₦200,000, plus the tax due and interest.<small>Based on the Nigeria Tax Administration Act 2025. Penalties depend on your circumstances.</small></p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <h2>Contact Us</h2>
+    <p>Whatsapp: <strong>0808 xxx 9999</strong></p>
+    <p>Email: <strong>yyyy@gmail.com</strong></p>
+    <p>Tiktok: <strong>Matchpoint Books</strong></p>
+  </footer>
+  <a class="btn floating" href="#get-started">Start My Free Two Weeks</a>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
