@@ -1,24 +1,42 @@
-// Put your business WhatsApp number here in international format, digits only, e.g. '2348012345678'
-const WHATSAPP_NUMBER = '';
+const menuToggle = document.getElementById("menuToggle");
+const siteNav = document.getElementById("siteNav");
 
-const toggle = document.getElementById('menuToggle');
-const nav = document.getElementById('siteNav');
-const setMenu = (open) => {
-  nav.classList.toggle('open', open);
-  toggle.setAttribute('aria-expanded', open);
-};
-toggle.addEventListener('click', () => setMenu(!nav.classList.contains('open')));
-nav.addEventListener('click', (e) => { if (e.target.tagName === 'A') setMenu(false); });
+if (menuToggle && siteNav) {
+  menuToggle.addEventListener("click", () => {
+    const isOpen = siteNav.classList.toggle("open");
+    menuToggle.setAttribute("aria-expanded", String(isOpen));
+    menuToggle.setAttribute(
+      "aria-label",
+      isOpen ? "Close navigation" : "Open navigation"
+    );
+  });
 
-document.getElementById('leadForm').addEventListener('submit', (e) => {
-  e.preventDefault();
-  const data = new FormData(e.target);
-  const message = document.getElementById('formMessage');
-  if (!WHATSAPP_NUMBER) {
-    message.textContent = 'This form is not connected yet, so your request was not sent.';
-    return;
-  }
-  const text = `Hello Matchpoint Books, my name is ${data.get('name')}. My WhatsApp number is ${data.get('whatsapp')}. I would like help with ${data.get('service')}.`;
-  message.textContent = 'Opening WhatsApp. Press send there to complete your request.';
-  window.location.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
-});
+  siteNav.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => {
+      siteNav.classList.remove("open");
+      menuToggle.setAttribute("aria-expanded", "false");
+      menuToggle.setAttribute("aria-label", "Open navigation");
+    });
+  });
+}
+
+/*
+  The lead form is presentation-ready, but it needs to be connected to
+  your form backend, CRM, email service or WhatsApp workflow before launch.
+  This handler prevents a false "success" message.
+*/
+const leadForm = document.getElementById("leadForm");
+const formMessage = document.getElementById("formMessage");
+
+if (leadForm) {
+  leadForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+
+    if (!leadForm.reportValidity()) return;
+
+    if (formMessage) {
+      formMessage.textContent =
+        "Your form is ready. Connect this form to your submission service to receive enquiries.";
+    }
+  });
+}
