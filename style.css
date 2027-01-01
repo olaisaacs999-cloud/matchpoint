@@ -54,9 +54,25 @@ input,select{width:100%;font:inherit;background:transparent;border:1px solid #00
 #formMessage{margin-top:12px;font-weight:600;color:var(--navy);text-align:center}
 .faqs{padding:6px 8px 18px}
 details{border:1px solid #000;border-radius:5px;margin-top:12px}
-summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:56px;padding:10px 14px;cursor:pointer}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"";width:8px;height:8px;border:solid var(--ink);border-width:0 2px 2px 0;transform:rotate(45deg);flex:none}
+.service.flip {
+  flex-direction: row-reverse;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px;
+}
+
+.service.flip img {
+  display: block;
+  width: 80px;
+  min-width: 80px;
+  height: 120px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+.service img {
+  display: block;
+  object-fit: cover;
+}
 details[open] summary::after{transform:rotate(225deg)}
 details p{padding:0 14px 14px}
 details small{display:block;margin-top:8px;color:#555}
